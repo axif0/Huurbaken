@@ -24,6 +24,7 @@ export function LeadForm({ locale, t }: Props) {
   const summaryRef = useRef<HTMLDivElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const cityInputRef = useRef<HTMLInputElement>(null);
   const unitsInputRef = useRef<HTMLInputElement>(null);
   const rentInputRef = useRef<HTMLInputElement>(null);
   const baseId = useId();
@@ -34,8 +35,13 @@ export function LeadForm({ locale, t }: Props) {
 
   useEffect(() => {
     function onPrefill(e: Event) {
-      const detail = (e as CustomEvent<{ units?: number; monthlyRent?: number }>).detail;
+      const detail = (
+        e as CustomEvent<{ city?: string; units?: number; monthlyRent?: number }>
+      ).detail;
       if (!detail) return;
+      if (cityInputRef.current && typeof detail.city === "string") {
+        cityInputRef.current.value = detail.city;
+      }
       if (unitsInputRef.current && typeof detail.units === "number") {
         unitsInputRef.current.value = String(detail.units);
       }
@@ -280,6 +286,7 @@ export function LeadForm({ locale, t }: Props) {
             {t.form.city} <span aria-hidden="true">*</span>
           </label>
           <input
+            ref={cityInputRef}
             id={`${baseId}-city`}
             name="city"
             required

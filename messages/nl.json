@@ -44,6 +44,48 @@
     "applied": "Overgenomen in het formulier hieronder",
     "disclaimer": "Indicatieve demoberekening (13×–16× bruto jaarhuur). Het definitieve bod hangt af van locatie, huurcontract en staat van het pand."
   },
+  "comparison": {
+    "eyebrow": "Direct vs. traditioneel",
+    "title": "Waarom direct beter werkt dan Funda",
+    "lead": "Vergelijk directe verkoop aan Huurbaken met een openbare verkoop via een traditionele makelaar.",
+    "directLabel": "Huurbaken Direct",
+    "agentLabel": "Traditionele makelaar (Funda)",
+    "rows": [
+      {
+        "metric": "Makelaarskosten",
+        "direct": "€0 — geen courtage",
+        "agent": "1,5% – 2% + btw"
+      },
+      {
+        "metric": "Huurder & discretie",
+        "direct": "100% off-market, geen kijkdagen",
+        "agent": "Openbare foto's & bezichtigingen"
+      },
+      {
+        "metric": "Financieringsrisico",
+        "direct": "Eigen Duits vermogen — geen voorbehoud",
+        "agent": "4–6 weken financieringsvoorbehoud"
+      },
+      {
+        "metric": "Overdracht",
+        "direct": "Flexibel, vanaf 2–4 weken bij notaris",
+        "agent": "Gemiddeld 3–6+ maanden"
+      }
+    ]
+  },
+  "regions": {
+    "eyebrow": "Waar wij kopen",
+    "title": "Actief in heel Nederland",
+    "lead": "Kies een stad om onze aankoopfocus te zien en uw plaats direct in te vullen.",
+    "activePrefix": "Actief op zoek naar verhuurde appartementen, woningen en panden in",
+    "otherLabel": "Andere Nederlandse plaats",
+    "otherActive": "Wij beoordelen verhuurd vastgoed door heel Nederland, in alle provincies.",
+    "cta": "Aanvraag voor"
+  },
+  "stickyCta": {
+    "sub": "Reactie binnen 24 uur",
+    "cta": "Gegevens achterlaten"
+  },
   "faq": {
     "eyebrow": "Veelgestelde vragen",
     "title": "Duidelijkheid voor verhuurders",

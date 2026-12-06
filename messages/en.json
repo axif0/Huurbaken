@@ -44,6 +44,48 @@
     "applied": "Filled into the form below",
     "disclaimer": "Indicative demo estimate (13×–16× gross annual rent). Final offers depend on location, lease terms, and condition."
   },
+  "comparison": {
+    "eyebrow": "Direct vs. traditional",
+    "title": "Why direct beats listing publicly",
+    "lead": "Compare selling directly to Huurbaken against listing a rented home through a traditional broker.",
+    "directLabel": "Huurbaken Direct",
+    "agentLabel": "Traditional Agent (Funda)",
+    "rows": [
+      {
+        "metric": "Brokerage fee",
+        "direct": "€0 — no agent commission",
+        "agent": "1.5% – 2% + VAT"
+      },
+      {
+        "metric": "Tenant & privacy",
+        "direct": "100% off-market, no viewings",
+        "agent": "Public photos & multiple viewings"
+      },
+      {
+        "metric": "Financing risk",
+        "direct": "Own German equity — no financing clause",
+        "agent": "4–6 week bank contingency"
+      },
+      {
+        "metric": "Closing timeline",
+        "direct": "Flexible, from 2–4 weeks at notary",
+        "agent": "3–6+ months average"
+      }
+    ]
+  },
+  "regions": {
+    "eyebrow": "Where we buy",
+    "title": "Active across the Netherlands",
+    "lead": "Select a city to check our acquisition focus and pre-fill your inquiry.",
+    "activePrefix": "Actively buying rented apartments, homes & buildings in",
+    "otherLabel": "Other Dutch city",
+    "otherActive": "We review rented properties nationwide across all Dutch provinces.",
+    "cta": "Inquire for"
+  },
+  "stickyCta": {
+    "sub": "Response within 24h",
+    "cta": "Leave details"
+  },
   "faq": {
     "eyebrow": "Landlord FAQ",
     "title": "Common questions from owners",
