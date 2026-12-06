@@ -15,13 +15,13 @@
   },
   "hero": {
     "headline": "Sell your rented property — directly to us.",
-    "sub": "Huurbaken is a German-backed property investment company. We buy rented homes and buildings directly from owners in the Netherlands. The tenant stays. You get clarity.",
+    "sub": "Huurbaken is a German-backed property investment company. We buy rented homes and buildings directly from owners in the Netherlands. The tenant stays, you get clarity.",
     "cta": "Leave your details",
     "ctaSecondary": "How it works"
   },
   "why": {
     "title": "Why owners choose Huurbaken",
-    "lead": "No public listing marathon. No agent fees. A discreet conversation about a fair offer — grounded in Dutch tenant protection.",
+    "lead": "No public sale, no agent fees. Just a discreet conversation about a fair offer, grounded in Dutch tenant protection.",
     "items": [
       { "title": "Tenant stays", "body": "Under Dutch law, sale does not break the lease (koop breekt geen huur). We take over the existing contract." },
       { "title": "Direct buyer", "body": "You speak with the party that buys — no middle layers." },
@@ -52,7 +52,7 @@
     "title": "About Huurbaken",
     "lead": "Huurbaken is a German-backed property investment company that buys rented homes and buildings directly from owners in the Netherlands.",
     "p1": "Huurbaken GmbH acquires rented assets in the Netherlands directly from private and professional owners. Our aim is simple: a discreet exit from landlordship without forcing the lease to end — consistent with the Dutch principle that a sale does not break a tenancy.",
-    "p2": "We operate from Berlin as an investment company and are active in the Dutch market. Every inquiry gets a dedicated contact.",
+    "p2": "We are headquartered in Berlin and invest only in rented property in the Netherlands. Every inquiry gets a dedicated contact.",
     "valuesTitle": "What we stand for",
     "values": [
       { "title": "Discretion", "body": "No public listings. Respect for tenant and owner." },
@@ -145,7 +145,7 @@
     "contactBody": "Questions or deletion requests: contact@huurbaken.example."
   },
   "footer": {
-    "tagline": "German-backed buyer of rented real estate in the Netherlands.",
+    "tagline": "German-backed property investor. We buy rented real estate in the Netherlands.",
     "company": "Huurbaken GmbH",
     "address": "Friedrichstraße 123, 10117 Berlin, Germany",
     "rights": "Fictional demo site — test data only."

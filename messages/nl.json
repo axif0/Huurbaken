@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Huurbaken — Verhuurde woningen direct verkopen",
-    "description": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder die verhuurde woningen en panden rechtstreeks van eigenaren in Nederland koopt."
+    "description": "Huurbaken is een vastgoedinvesteerder met Duits kapitaal. Wij kopen verhuurde woningen en panden rechtstreeks van eigenaren in Nederland."
   },
   "nav": {
     "home": "Home",
@@ -15,13 +15,13 @@
   },
   "hero": {
     "headline": "Verkoop uw verhuurde pand — direct aan ons.",
-    "sub": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder. Wij kopen verhuurde woningen en gebouwen rechtstreeks van eigenaren in Nederland. De huurder blijft. U krijgt duidelijkheid.",
+    "sub": "Huurbaken is een vastgoedinvesteerder met Duits kapitaal. Wij kopen verhuurde woningen en panden rechtstreeks van eigenaren in Nederland. De huurder blijft zitten, u krijgt duidelijkheid.",
     "cta": "Laat uw gegevens achter",
     "ctaSecondary": "Hoe het werkt"
   },
   "why": {
     "title": "Waarom eigenaren voor Huurbaken kiezen",
-    "lead": "Geen openbare verkooptrajecten. Geen makelaarskosten. Een discreet gesprek over een eerlijk bod — met Nederlandse huurbescherming als uitgangspunt.",
+    "lead": "Geen openbare verkoop, geen makelaarskosten. Gewoon een discreet gesprek over een eerlijk bod, met de Nederlandse huurbescherming als uitgangspunt.",
     "items": [
       { "title": "Met huurder erin", "body": "Koop breekt geen huur. Wij nemen het lopende huurcontract over; voor de huurder verandert er niets wezenlijks." },
       { "title": "Directe koper", "body": "U spreekt met de partij die koopt — geen tussenlagen." },
@@ -50,9 +50,9 @@
   },
   "about": {
     "title": "Over Huurbaken",
-    "lead": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder die verhuurde woningen en panden rechtstreeks van eigenaren in Nederland koopt.",
+    "lead": "Huurbaken is een vastgoedinvesteerder met Duits kapitaal die verhuurde woningen en panden rechtstreeks van eigenaren in Nederland koopt.",
     "p1": "Huurbaken GmbH koopt verhuurde objecten in Nederland rechtstreeks van particuliere en professionele eigenaren. Ons doel is eenvoud: een discrete exit uit verhuurderschap, zonder het huurcontract te forceren — in lijn met het Nederlandse beginsel dat koop geen huur breekt.",
-    "p2": "Wij werken vanuit Berlijn als investeringsmaatschappij en zijn actief op de Nederlandse markt. Elke aanvraag krijgt een vast aanspreekpunt.",
+    "p2": "Ons hoofdkantoor staat in Berlijn; wij investeren uitsluitend in verhuurd vastgoed in Nederland. Elke aanvraag krijgt een vaste contactpersoon.",
     "valuesTitle": "Waar wij voor staan",
     "values": [
       { "title": "Discretie", "body": "Geen openbare listings. Respect voor huurder en eigenaar." },
@@ -145,10 +145,10 @@
     "contactBody": "Vragen of verwijderingsverzoeken: contact@huurbaken.example."
   },
   "footer": {
-    "tagline": "Duits-gefinancierde koper van verhuurd vastgoed in Nederland.",
+    "tagline": "Vastgoedinvesteerder met Duits kapitaal. Wij kopen verhuurd vastgoed in Nederland.",
     "company": "Huurbaken GmbH",
     "address": "Friedrichstraße 123, 10117 Berlin, Duitsland",
-    "rights": "Fictieve demosite — testgegevens alleen."
+    "rights": "Fictieve demosite — alleen testgegevens."
   },
   "notFound": {
     "title": "Pagina niet gevonden",
