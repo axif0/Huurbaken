@@ -9,6 +9,8 @@ export default defineConfig({
       images: { optimizer: imagesOptimizer() },
     }),
     cloudflare({
+      // Same local D1 as `wrangler d1 ... --local`, so migrations apply once for both.
+      persistState: { path: ".wrangler/state" },
       viteEnvironment: {
         name: "rsc",
         childEnvironments: ["ssr"],

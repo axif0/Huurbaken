@@ -33,10 +33,11 @@ German-backed property investment company (fictional demo) that buys **rented ho
 
 | Pair | Approx ratio | AA body text |
 |------|--------------|--------------|
-| Teal `#0F6B5C` on white | ~5.4:1 | Pass |
-| White on teal `#0F6B5C` | ~5.4:1 | Pass (buttons) |
-| Copper `#B87333` on white | ~3.8:1 | Fail — decoration / large text only |
-| Copper safe `#8A5224` on white | ~5.5:1 | Pass |
+| Teal `#0F6B5C` on white | 6.41:1 | Pass |
+| White on teal `#0F6B5C` | 6.41:1 | Pass (buttons) |
+| Copper `#B87333` on white | 3.79:1 | Fail — decoration / large text only |
+| Copper safe `#8A5224` on white | 6.34:1 | Pass |
+| Ink `#171A20` on white | 17.43:1 | Pass |
 
 ## Stack
 
@@ -60,7 +61,8 @@ components/          Header, Footer, LeadForm
 lib/                 i18n, seo, phone, postcode, validations
 messages/            nl.json, en.json
 migrations/          0001_create_leads.sql, 0002_extend_leads.sql
-middleware.ts        security headers + x-locale
+proxy.ts             security headers + x-locale (Next 16 proxy convention)
+public/_headers      baseline headers for static assets
 ```
 
 ## Local setup
@@ -71,9 +73,9 @@ npx wrangler d1 migrations apply huurbaken-leads --local
 npm run dev
 ```
 
-`vite` persists local D1 under `.cloudflare/state/` while `wrangler d1 … --local` uses `.wrangler/state/`. After migrations, if inserts fail with `no such table: leads`, apply the SQL files once to the Vite DB (same hash filename under `.cloudflare/state/v3/d1/…/*.sqlite`) or copy the migrated sqlite from `.wrangler/state/`.
+`vite.config.ts` points the dev server at `.wrangler/state`, so `npm run dev` and `wrangler d1 … --local` share one local database.
 
-Query local leads (Wrangler store):
+Query local leads:
 
 ```bash
 npx wrangler d1 execute huurbaken-leads --local --command "SELECT reference, email, created_at FROM leads ORDER BY created_at DESC LIMIT 5"
@@ -126,7 +128,8 @@ Honeypot filled → fake `200` success, no D1 write. Duplicate `idempotency_key`
 - **CSP** allows `'unsafe-inline'` for scripts/styles (vinext/React hydration). Tighten with nonces when the toolchain supports it.
 - Add **Cloudflare Turnstile**, Workers **rate limiting** / KV per IP, email/CRM webhook on insert.
 - GDPR retention job + deletion endpoint; analytics; automated e2e; error monitoring.
-- Prefer PNG OG image (`og.svg` is a lightweight stand-in).
+- **Legacy columns** `full_name`, `property_type`, `currently_rented`, `consent` are `NOT NULL` in the original production table. The API fills them (`full_name` mirrors `name`; the others get fixed placeholder values) so existing rows and constraints stay untouched. Drop them in a later table rebuild once old rows are migrated or archived.
+- OG image: `public/og.png` (1200×630) is generated from `public/og.svg`.
 
 ## Privacy contact
 
