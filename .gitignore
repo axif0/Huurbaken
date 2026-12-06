@@ -11,4 +11,5 @@ dist/
 .dev.vars.*
 *.log
 .DS_Store
+*.tsbuildinfo
 PROD.txt
