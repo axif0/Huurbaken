@@ -346,23 +346,30 @@ export function LeadForm({ locale, t }: Props) {
         />
       </div>
 
-      <label className="flex items-start gap-3 text-[13px] leading-relaxed text-pewter">
+      <div className="flex items-start gap-3 text-[13px] leading-relaxed text-pewter">
         <input
+          id={`${baseId}-consent`}
           type="checkbox"
           name="consent"
           required
           aria-required="true"
           aria-invalid={!!errors.consent}
-          className="mt-1 h-5 w-5 accent-teal"
+          aria-describedby={errors.consent ? `${baseId}-consent-err` : undefined}
+          className="mt-1 h-5 w-5 min-h-5 min-w-5 accent-teal"
         />
-        <span>
+        <label htmlFor={`${baseId}-consent`} className="min-h-11">
           {t.form.consentBefore}{" "}
           <Link href={localizedPath(locale, "privacy")} className="underline underline-offset-2 hover:text-ink">
             {t.form.privacyLink}
           </Link>
-          {t.form.consentAfter}
-        </span>
-      </label>
+          {t.form.consentAfter} <span aria-hidden="true">*</span>
+        </label>
+      </div>
+      {errors.consent ? (
+        <p id={`${baseId}-consent-err`} className="text-[12px] text-red-700">
+          {errMsg("consent", errors.consent)}
+        </p>
+      ) : null}
 
       <button type="submit" disabled={pending} className="btn-primary min-h-11 transition-hb disabled:opacity-60">
         {pending ? t.form.submitting : t.form.submit}

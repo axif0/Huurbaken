@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" fill="none" role="img" aria-label="Huurbaken">
+  <path d="M18 36V14l10-6 10 6v22" stroke="#0F6B5C" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M28 8v28" stroke="#0F6B5C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="28" cy="6" r="3" fill="#0F6B5C"/>
+  <path d="M22 36h12" stroke="#1B2A2F" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="52" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#1B2A2F" letter-spacing="-0.5">Huurbaken</text>
+</svg>

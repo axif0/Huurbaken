@@ -14,7 +14,6 @@ export default defineConfig({
     env: {
       ASSETS: bindings.assets(),
       IMAGES: bindings.images(),
-      // New D1 database for lead form only — apply migrations/0001_leads.sql after create
       DB: bindings.d1({
         name: "huurbaken-leads",
         id: "66fbc5db-d2fa-4f15-9cbc-d43792139391",
