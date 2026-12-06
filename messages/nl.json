@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": "Huurbaken — Verhuurde woningen direct verkopen",
+    "description": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder die verhuurde woningen en panden rechtstreeks van eigenaren in Nederland koopt."
+  },
+  "nav": {
+    "home": "Home",
+    "how": "Hoe het werkt",
+    "about": "Over ons",
+    "sell": "Verkoop uw pand",
+    "privacy": "Privacy",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "skip": "Ga naar inhoud"
+  },
+  "hero": {
+    "headline": "Verkoop uw verhuurde pand — direct aan ons.",
+    "sub": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder. Wij kopen verhuurde woningen en gebouwen rechtstreeks van eigenaren in Nederland. De huurder blijft. U krijgt duidelijkheid.",
+    "cta": "Laat uw gegevens achter",
+    "ctaSecondary": "Hoe het werkt"
+  },
+  "why": {
+    "title": "Waarom eigenaren voor Huurbaken kiezen",
+    "lead": "Geen openbare verkooptrajecten. Geen makelaarskosten. Een discreet gesprek over een eerlijk bod — met Nederlandse huurbescherming als uitgangspunt.",
+    "items": [
+      { "title": "Met huurder erin", "body": "Koop breekt geen huur. Wij nemen het lopende huurcontract over; voor de huurder verandert er niets wezenlijks." },
+      { "title": "Directe koper", "body": "U spreekt met de partij die koopt — geen tussenlagen." },
+      { "title": "Tempo en rust", "body": "Heldere stappen van aanvraag tot notaris." }
+    ]
+  },
+  "teaser": {
+    "title": "Van aanvraag tot overdracht",
+    "body": "Vier stappen. Geen verrassingen.",
+    "cta": "Bekijk het proces"
+  },
+  "finalCta": {
+    "title": "Klaar om te praten over uw pand?",
+    "body": "Laat uw gegevens achter. Wij nemen binnen 24 uur contact op.",
+    "cta": "Start uw aanvraag"
+  },
+  "how": {
+    "title": "Hoe het werkt",
+    "lead": "Een kort, duidelijk traject — afgestemd op verhuurd vastgoed in Nederland.",
+    "steps": [
+      { "title": "Aanvraag", "body": "U deelt basisgegevens over het pand en hoe wij u bereiken." },
+      { "title": "Gesprek & analyse", "body": "Wij bekijken locatie, huurcontract en staat van het object." },
+      { "title": "Bod", "body": "U ontvangt een vrijblijvend bod met heldere voorwaarden." },
+      { "title": "Notaris & overdracht", "body": "Bij akkoord regelen wij de juridische afronding. De huurder blijft — koop breekt geen huur." }
+    ]
+  },
+  "about": {
+    "title": "Over Huurbaken",
+    "lead": "Huurbaken is een Duits-gefinancierde vastgoedinvesteerder die verhuurde woningen en panden rechtstreeks van eigenaren in Nederland koopt.",
+    "p1": "Huurbaken GmbH koopt verhuurde objecten in Nederland rechtstreeks van particuliere en professionele eigenaren. Ons doel is eenvoud: een discrete exit uit verhuurderschap, zonder het huurcontract te forceren — in lijn met het Nederlandse beginsel dat koop geen huur breekt.",
+    "p2": "Wij werken vanuit Berlijn als investeringsmaatschappij en zijn actief op de Nederlandse markt. Elke aanvraag krijgt een vast aanspreekpunt.",
+    "valuesTitle": "Waar wij voor staan",
+    "values": [
+      { "title": "Discretie", "body": "Geen openbare listings. Respect voor huurder en eigenaar." },
+      { "title": "Eerlijke biedingen", "body": "Transparante aannames — u weet waar u aan toe bent." },
+      { "title": "Continuïteit voor huurders", "body": "Het contract gaat over; de woning blijft een thuis." }
+    ]
+  },
+  "sell": {
+    "title": "Verkoop uw pand",
+    "lead": "Vul het formulier in. Testgegevens zijn welkom — dit is een demo-omgeving.",
+    "successTitle": "Bedankt — wij hebben uw aanvraag ontvangen.",
+    "successBody": "Wij nemen binnen 24 uur contact met u op.",
+    "referenceLabel": "Uw referentie",
+    "error": "Controleer de gemarkeerde velden en probeer opnieuw.",
+    "networkError": "Er ging iets mis bij het versturen. Probeer het later opnieuw."
+  },
+  "form": {
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "postcode": "Postcode",
+    "city": "Plaats",
+    "units": "Aantal eenheden",
+    "monthlyRent": "Maandhuur in euro (optioneel)",
+    "message": "Bericht (optioneel)",
+    "consentBefore": "Ik ga akkoord met de verwerking van mijn gegevens zoals beschreven in het",
+    "privacyLink": "privacybeleid",
+    "consentAfter": ", zodat Huurbaken contact kan opnemen over mijn pand.",
+    "submit": "Verstuur aanvraag",
+    "submitting": "Bezig met versturen…",
+    "errors": {
+      "invalid": "Ongeldige invoer",
+      "name": {
+        "required": "Naam is verplicht",
+        "too_short": "Naam is te kort",
+        "too_long": "Naam is te lang"
+      },
+      "email": {
+        "required": "E-mail is verplicht",
+        "invalid_email": "Voer een geldig e-mailadres in",
+        "too_long": "E-mail is te lang"
+      },
+      "phone": {
+        "required": "Telefoonnummer is verplicht",
+        "invalid_phone": "Voer een geldig Nederlands nummer in (+31, 06, …)"
+      },
+      "postcode": {
+        "required": "Postcode is verplicht",
+        "invalid_postcode": "Gebruik een Nederlandse postcode (1234 AB)"
+      },
+      "city": {
+        "required": "Plaats is verplicht",
+        "too_short": "Plaatsnaam is te kort",
+        "too_long": "Plaatsnaam is te lang"
+      },
+      "units": {
+        "required": "Aantal eenheden is verplicht",
+        "invalid_units": "Voer een geheel getal tussen 1 en 500 in"
+      },
+      "monthly_rent": {
+        "invalid_rent": "Maandhuur moet tussen 0 en 100.000 euro liggen"
+      },
+      "message": {
+        "too_long": "Bericht is te lang (max. 1000 tekens)"
+      },
+      "consent": {
+        "consent_required": "Toestemming is verplicht"
+      },
+      "locale": {
+        "invalid_locale": "Ongeldige taal"
+      },
+      "idempotency_key": {
+        "invalid_uuid": "Sessie ongeldig — herlaad de pagina"
+      },
+      "form": {
+        "invalid": "Controleer het formulier"
+      }
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "Dit is een fictieve demosite. Onderstaande beschrijft hoe de demofunctie omgaat met testdata.",
+    "collectTitle": "Wat we verzamelen",
+    "collectBody": "Via het verkoopformulier: naam, e-mail, telefoon, postcode, plaats, aantal eenheden, optionele maandhuur en bericht, taal, toestemmingsmoment, en een verkorte user-agent. We slaan geen IP-adressen op.",
+    "whyTitle": "Waarom",
+    "whyBody": "Uitsluitend om contact op te nemen over een mogelijke aankoop van uw verhuurde pand in Nederland.",
+    "retainTitle": "Bewaartermijn",
+    "retainBody": "Demogegevens worden bewaard zolang de demo actief is, of tot u verwijdering vraagt via contact@huurbaken.example.",
+    "contactTitle": "Contact",
+    "contactBody": "Vragen of verwijderingsverzoeken: contact@huurbaken.example."
+  },
+  "footer": {
+    "tagline": "Duits-gefinancierde koper van verhuurd vastgoed in Nederland.",
+    "company": "Huurbaken GmbH",
+    "address": "Friedrichstraße 123, 10117 Berlin, Duitsland",
+    "rights": "Fictieve demosite — testgegevens alleen."
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "body": "Deze pagina bestaat niet of is verplaatst.",
+    "cta": "Naar home"
+  }
+}

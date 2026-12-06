@@ -8,7 +8,8 @@
 		"react": "latest",
 		"react-dom": "latest",
 		"react-server-dom-webpack": "latest",
-		"vinext": "latest"
+		"vinext": "latest",
+		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "beta",
@@ -20,6 +21,7 @@
 		"@vitejs/plugin-rsc": "latest",
 		"cf": "^1.0.0-rc.7",
 		"tailwindcss": "latest",
+		"tsx": "^4.23.15",
 		"typescript": "latest",
 		"vite": "8.3.0"
 	},
@@ -30,6 +32,8 @@
 		"start": "vite preview",
 		"deploy": "vinext-cloudflare deploy",
 		"preview": "npm run build && npm run start --",
+		"typecheck": "tsc --noEmit",
+		"check:lead": "tsx lib/check-lead.ts",
 		"cf-typegen": "cf workers types"
 	}
 }

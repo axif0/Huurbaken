@@ -1,13 +1,14 @@
-node_modules
-.env*
-.next
-next-env.d.ts
-/dist/
-.vinext/
+node_modules/
+.next/
 .cloudflare/
-
-# wrangler files
-.wrangler
-.dev.vars*
-!.dev.vars.example
+.vinext/
+.wrangler/
+dist/
+.env
+.env.*
 !.env.example
+.dev.vars
+.dev.vars.*
+*.log
+.DS_Store
+PROD.txt

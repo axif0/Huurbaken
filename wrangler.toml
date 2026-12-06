@@ -1,0 +1,9 @@
+name = "huurbaken"
+compatibility_date = "2026-12-06"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "huurbaken-leads"
+database_id = "66fbc5db-d2fa-4f15-9cbc-d43792139391"
+migrations_dir = "migrations"

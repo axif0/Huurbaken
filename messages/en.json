@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": "Huurbaken — Sell rented property directly",
+    "description": "Huurbaken is a German-backed property investment company that buys rented homes and buildings directly from owners in the Netherlands."
+  },
+  "nav": {
+    "home": "Home",
+    "how": "How it works",
+    "about": "About",
+    "sell": "Sell your property",
+    "privacy": "Privacy",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "headline": "Sell your rented property — directly to us.",
+    "sub": "Huurbaken is a German-backed property investment company. We buy rented homes and buildings directly from owners in the Netherlands. The tenant stays. You get clarity.",
+    "cta": "Leave your details",
+    "ctaSecondary": "How it works"
+  },
+  "why": {
+    "title": "Why owners choose Huurbaken",
+    "lead": "No public listing marathon. No agent fees. A discreet conversation about a fair offer — grounded in Dutch tenant protection.",
+    "items": [
+      { "title": "Tenant stays", "body": "Under Dutch law, sale does not break the lease (koop breekt geen huur). We take over the existing contract." },
+      { "title": "Direct buyer", "body": "You speak with the party that buys — no middle layers." },
+      { "title": "Pace and calm", "body": "Clear steps from inquiry to notary." }
+    ]
+  },
+  "teaser": {
+    "title": "From inquiry to transfer",
+    "body": "Four steps. No surprises.",
+    "cta": "See the process"
+  },
+  "finalCta": {
+    "title": "Ready to talk about your property?",
+    "body": "Leave your details. We will contact you within 24 hours.",
+    "cta": "Start your inquiry"
+  },
+  "how": {
+    "title": "How it works",
+    "lead": "A short, clear process designed for rented real estate in the Netherlands.",
+    "steps": [
+      { "title": "Inquiry", "body": "Share basic details about the property and how we can reach you." },
+      { "title": "Call & review", "body": "We review location, lease, and condition of the asset." },
+      { "title": "Offer", "body": "You receive a non-binding offer with clear terms." },
+      { "title": "Notary & transfer", "body": "If you accept, we handle closing. The tenant stays — sale does not break the lease." }
+    ]
+  },
+  "about": {
+    "title": "About Huurbaken",
+    "lead": "Huurbaken is a German-backed property investment company that buys rented homes and buildings directly from owners in the Netherlands.",
+    "p1": "Huurbaken GmbH acquires rented assets in the Netherlands directly from private and professional owners. Our aim is simple: a discreet exit from landlordship without forcing the lease to end — consistent with the Dutch principle that a sale does not break a tenancy.",
+    "p2": "We operate from Berlin as an investment company and are active in the Dutch market. Every inquiry gets a dedicated contact.",
+    "valuesTitle": "What we stand for",
+    "values": [
+      { "title": "Discretion", "body": "No public listings. Respect for tenant and owner." },
+      { "title": "Fair offers", "body": "Transparent assumptions — you know where you stand." },
+      { "title": "Tenant continuity", "body": "The contract transfers; the home remains a home." }
+    ]
+  },
+  "sell": {
+    "title": "Sell your property",
+    "lead": "Fill in the form. Test data is welcome — this is a demo environment.",
+    "successTitle": "Thank you — we received your inquiry.",
+    "successBody": "We will contact you within 24 hours.",
+    "referenceLabel": "Your reference",
+    "error": "Check the highlighted fields and try again.",
+    "networkError": "Something went wrong while sending. Please try again later."
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "postcode": "Postcode",
+    "city": "City",
+    "units": "Number of units",
+    "monthlyRent": "Monthly rent in euros (optional)",
+    "message": "Message (optional)",
+    "consentBefore": "I agree to the processing of my details as described in the",
+    "privacyLink": "privacy policy",
+    "consentAfter": ", so Huurbaken can contact me about my property.",
+    "submit": "Submit inquiry",
+    "submitting": "Submitting…",
+    "errors": {
+      "invalid": "Invalid input",
+      "name": {
+        "required": "Name is required",
+        "too_short": "Name is too short",
+        "too_long": "Name is too long"
+      },
+      "email": {
+        "required": "Email is required",
+        "invalid_email": "Enter a valid email address",
+        "too_long": "Email is too long"
+      },
+      "phone": {
+        "required": "Phone number is required",
+        "invalid_phone": "Enter a valid Dutch number (+31, 06, …)"
+      },
+      "postcode": {
+        "required": "Postcode is required",
+        "invalid_postcode": "Use a Dutch postcode (1234 AB)"
+      },
+      "city": {
+        "required": "City is required",
+        "too_short": "City name is too short",
+        "too_long": "City name is too long"
+      },
+      "units": {
+        "required": "Number of units is required",
+        "invalid_units": "Enter a whole number between 1 and 500"
+      },
+      "monthly_rent": {
+        "invalid_rent": "Monthly rent must be between 0 and 100,000 euros"
+      },
+      "message": {
+        "too_long": "Message is too long (max 1000 characters)"
+      },
+      "consent": {
+        "consent_required": "Consent is required"
+      },
+      "locale": {
+        "invalid_locale": "Invalid language"
+      },
+      "idempotency_key": {
+        "invalid_uuid": "Invalid session — reload the page"
+      },
+      "form": {
+        "invalid": "Please check the form"
+      }
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "This is a fictional demo site. The following describes how the demo handles test data.",
+    "collectTitle": "What we collect",
+    "collectBody": "Via the sell form: name, email, phone, postcode, city, number of units, optional monthly rent and message, locale, consent timestamp, and a truncated user-agent. We do not store IP addresses.",
+    "whyTitle": "Why",
+    "whyBody": "Only to contact you about a possible purchase of your rented property in the Netherlands.",
+    "retainTitle": "Retention",
+    "retainBody": "Demo data is kept while the demo is active, or until you request deletion via contact@huurbaken.example.",
+    "contactTitle": "Contact",
+    "contactBody": "Questions or deletion requests: contact@huurbaken.example."
+  },
+  "footer": {
+    "tagline": "German-backed buyer of rented real estate in the Netherlands.",
+    "company": "Huurbaken GmbH",
+    "address": "Friedrichstraße 123, 10117 Berlin, Germany",
+    "rights": "Fictional demo site — test data only."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page does not exist or has moved.",
+    "cta": "Go home"
+  }
+}
