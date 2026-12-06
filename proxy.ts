@@ -1,12 +1,14 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { SECURITY_HEADERS } from "@/lib/security-headers";
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const localeMatch = pathname.match(/^\/(nl|en)(\/|$)/);
   const locale = localeMatch?.[1] || "nl";
 
-  const response = NextResponse.next();
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set("x-locale", locale);
+  const response = NextResponse.next({ request: { headers: requestHeaders } });
   response.headers.set("x-locale", locale);
   for (const [k, v] of Object.entries(SECURITY_HEADERS)) {
     response.headers.set(k, v);

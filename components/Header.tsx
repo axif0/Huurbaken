@@ -49,8 +49,8 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
             src="/brand/logo.svg"
             alt="Huurbaken"
             fill
+            sizes="132px"
             className={`object-contain object-left transition-hb ${overlay ? "brightness-0 invert" : ""}`}
-            priority
           />
         </Link>
 

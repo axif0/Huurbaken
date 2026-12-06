@@ -108,11 +108,12 @@ img {
 }
 
 .panel-scrim {
+  /* Bottom stop is dark enough for white/85 body text (>= 4.5:1) over any photo. */
   background: linear-gradient(
     to top,
-    rgb(23 26 32 / 0.72) 0%,
-    rgb(23 26 32 / 0.28) 48%,
-    rgb(23 26 32 / 0.12) 100%
+    rgb(23 26 32 / 0.86) 0%,
+    rgb(23 26 32 / 0.55) 45%,
+    rgb(23 26 32 / 0.18) 100%
   );
 }
 
