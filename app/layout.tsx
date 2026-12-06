@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { Newsreader, Sora } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -8,6 +9,7 @@ const newsreader = Newsreader({
   variable: "--font-display",
   display: "swap",
   weight: ["400", "500", "600"],
+  preload: true,
 });
 
 const sora = Sora({
@@ -15,10 +17,11 @@ const sora = Sora({
   variable: "--font-sans",
   display: "swap",
   weight: ["400", "500", "600"],
+  preload: true,
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://huurbaken.mamagptt.workers.dev"),
+  metadataBase: new URL(SITE_URL),
   title: "Huurbaken",
   description: "German-backed buyer of rented property in the Netherlands.",
   icons: { icon: "/favicon.svg" },
