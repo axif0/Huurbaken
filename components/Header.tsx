@@ -18,10 +18,8 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname() || `/${locale}`;
   const searchParams = useSearchParams();
-  const other: Locale = locale === "nl" ? "en" : "nl";
   const rest = pathname.replace(/^\/(nl|en)/, "") || "";
   const qs = searchParams?.toString();
-  const otherHref = `/${other}${rest}${qs ? `?${qs}` : ""}`;
   const overlay = variant === "overlay" && !scrolled && !open;
   const links = [
     { href: localizedPath(locale), label: t.nav.home },
@@ -55,26 +53,68 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
+          {links.map((l) => {
+            const active = pathname === l.href;
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                aria-current={active ? "page" : undefined}
+                className={`nav-link inline-flex min-h-11 items-center transition-hb focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${
+                  active
+                    ? overlay
+                      ? "text-white underline underline-offset-8 decoration-white/70"
+                      : "text-ink underline underline-offset-8 decoration-teal"
+                    : overlay
+                      ? "text-white/85 hover:text-white"
+                      : "text-graphite hover:text-ink"
+                }`}
+              >
+                {l.label}
+              </Link>
+            );
+          })}
+          <div
+            className={`inline-flex min-h-11 items-center gap-1.5 text-[13px] tracking-[0.06em] ${
+              overlay ? "text-white/60" : "text-pewter"
+            }`}
+            role="group"
+            aria-label="Language"
+          >
             <Link
-              key={l.href}
-              href={l.href}
-              className={`nav-link inline-flex min-h-11 items-center transition-hb focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${
-                overlay ? "text-white/90 hover:text-white" : "text-graphite hover:text-ink"
+              href={`/nl${rest}${qs ? `?${qs}` : ""}`}
+              hrefLang="nl"
+              aria-current={locale === "nl" ? "true" : undefined}
+              className={`px-1 py-1 transition-hb focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${
+                locale === "nl"
+                  ? overlay
+                    ? "font-semibold text-white"
+                    : "font-semibold text-ink"
+                  : overlay
+                    ? "hover:text-white"
+                    : "hover:text-ink"
               }`}
             >
-              {l.label}
+              NL
             </Link>
-          ))}
-          <Link
-            href={otherHref}
-            className={`nav-link inline-flex min-h-11 items-center uppercase tracking-[0.06em] transition-hb focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${
-              overlay ? "text-white/90" : "text-graphite"
-            }`}
-            hrefLang={other}
-          >
-            {other.toUpperCase()}
-          </Link>
+            <span aria-hidden="true">/</span>
+            <Link
+              href={`/en${rest}${qs ? `?${qs}` : ""}`}
+              hrefLang="en"
+              aria-current={locale === "en" ? "true" : undefined}
+              className={`px-1 py-1 transition-hb focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${
+                locale === "en"
+                  ? overlay
+                    ? "font-semibold text-white"
+                    : "font-semibold text-ink"
+                  : overlay
+                    ? "hover:text-white"
+                    : "hover:text-ink"
+              }`}
+            >
+              EN
+            </Link>
+          </div>
         </nav>
 
         <button
@@ -93,23 +133,47 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
       {open ? (
         <div id="mobile-nav" className="border-t border-ink/8 bg-white px-6 py-5 md:hidden">
           <nav aria-label="Mobile" className="flex flex-col gap-2">
-            {links.map((l) => (
+            {links.map((l) => {
+              const active = pathname === l.href;
+              return (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  aria-current={active ? "page" : undefined}
+                  className={`nav-link inline-flex min-h-11 items-center ${
+                    active ? "font-semibold text-teal" : "text-ink"
+                  }`}
+                  onClick={() => setOpen(false)}
+                >
+                  {l.label}
+                </Link>
+              );
+            })}
+            <div className="mt-1 flex items-center gap-3 border-t border-ink/8 pt-2">
               <Link
-                key={l.href}
-                href={l.href}
-                className="nav-link inline-flex min-h-11 items-center text-ink"
+                href={`/nl${rest}${qs ? `?${qs}` : ""}`}
+                hrefLang="nl"
+                aria-current={locale === "nl" ? "true" : undefined}
+                className={`nav-link inline-flex min-h-11 items-center ${
+                  locale === "nl" ? "font-semibold text-teal" : "text-graphite"
+                }`}
                 onClick={() => setOpen(false)}
               >
-                {l.label}
+                NL
               </Link>
-            ))}
-            <Link
-              href={otherHref}
-              className="nav-link inline-flex min-h-11 items-center text-copper-safe"
-              onClick={() => setOpen(false)}
-            >
-              {other.toUpperCase()}
-            </Link>
+              <span className="text-ink/25" aria-hidden="true">/</span>
+              <Link
+                href={`/en${rest}${qs ? `?${qs}` : ""}`}
+                hrefLang="en"
+                aria-current={locale === "en" ? "true" : undefined}
+                className={`nav-link inline-flex min-h-11 items-center ${
+                  locale === "en" ? "font-semibold text-teal" : "text-graphite"
+                }`}
+                onClick={() => setOpen(false)}
+              >
+                EN
+              </Link>
+            </div>
           </nav>
         </div>
       ) : null}

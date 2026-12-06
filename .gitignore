@@ -14,3 +14,5 @@ dist/
 .DS_Store
 *.tsbuildinfo
 PROD.txt
+DESIGN.md
+brand-spec.md

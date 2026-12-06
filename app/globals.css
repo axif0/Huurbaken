@@ -15,7 +15,7 @@
   --color-copper-safe: #8a5224;
   --font-display: "Newsreader", ui-serif, Georgia, serif;
   --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
-  --ease-tesla: cubic-bezier(0.5, 0, 0, 1);
+  --ease-hb: cubic-bezier(0.5, 0, 0, 1);
 }
 
 :root {
@@ -62,12 +62,12 @@ img {
 
 .transition-hb {
   transition:
-    color 0.33s var(--ease-tesla),
-    background-color 0.33s var(--ease-tesla),
-    opacity 0.33s var(--ease-tesla),
-    transform 0.33s var(--ease-tesla),
-    border-color 0.33s var(--ease-tesla),
-    box-shadow 0.25s var(--ease-tesla);
+    color 0.33s var(--ease-hb),
+    background-color 0.33s var(--ease-hb),
+    opacity 0.33s var(--ease-hb),
+    transform 0.33s var(--ease-hb),
+    border-color 0.33s var(--ease-hb),
+    box-shadow 0.25s var(--ease-hb);
 }
 
 @keyframes rise-in {
@@ -91,20 +91,20 @@ img {
 }
 
 .animate-rise {
-  animation: rise-in 0.7s var(--ease-tesla) both;
+  animation: rise-in 0.7s var(--ease-hb) both;
 }
 .animate-rise-d1 {
-  animation: rise-in 0.7s var(--ease-tesla) 0.08s both;
+  animation: rise-in 0.7s var(--ease-hb) 0.08s both;
 }
 .animate-rise-d2 {
-  animation: rise-in 0.7s var(--ease-tesla) 0.16s both;
+  animation: rise-in 0.7s var(--ease-hb) 0.16s both;
 }
 .animate-rise-d3 {
-  animation: rise-in 0.7s var(--ease-tesla) 0.24s both;
+  animation: rise-in 0.7s var(--ease-hb) 0.24s both;
 }
 
 .hero-media {
-  animation: ken 12s var(--ease-tesla) both;
+  animation: ken 12s var(--ease-hb) both;
 }
 
 .panel-scrim {

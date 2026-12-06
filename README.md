@@ -44,7 +44,7 @@ German-backed property investment company (fictional demo) that buys **rented ho
 - **vinext** (Next App Router on Cloudflare Workers)
 - Tailwind CSS v4, React 19, **Zod** validation
 - **D1** `huurbaken-leads` → table `leads`
-- Security headers via `middleware.ts` + API `Cache-Control: no-store`
+- Security headers via `proxy.ts` + API `Cache-Control: no-store`
 
 ### Architecture
 
