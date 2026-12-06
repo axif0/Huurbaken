@@ -38,7 +38,9 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-hb ${
-        overlay ? "bg-transparent" : "border-b border-ink/8 bg-white/80 backdrop-blur-md"
+        overlay
+          ? "bg-gradient-to-b from-ink/55 via-ink/25 to-transparent"
+          : "border-b border-ink/8 bg-white/80 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex h-14 max-w-[1400px] items-center justify-between gap-4 px-6 md:h-16 md:px-12">
