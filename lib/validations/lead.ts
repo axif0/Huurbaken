@@ -38,20 +38,21 @@ export type FieldErrors = Partial<
 const uuidRe =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
+// Fields are `unknown` so missing/mistyped values reach the transform and get our error codes, not Zod's English text.
 export const leadSchema = z
   .object({
-    name: z.string(),
-    email: z.string(),
-    phone: z.string(),
-    postcode: z.string(),
-    city: z.string(),
-    units: z.union([z.number(), z.string()]),
-    monthly_rent: z.union([z.number(), z.string(), z.null()]).optional(),
-    message: z.union([z.string(), z.null()]).optional(),
-    consent: z.union([z.boolean(), z.string()]),
-    locale: z.string(),
-    idempotency_key: z.string(),
-    honeypot: z.string().optional().default(""),
+    name: z.unknown().optional(),
+    email: z.unknown().optional(),
+    phone: z.unknown().optional(),
+    postcode: z.unknown().optional(),
+    city: z.unknown().optional(),
+    units: z.unknown().optional(),
+    monthly_rent: z.unknown().optional(),
+    message: z.unknown().optional(),
+    consent: z.unknown().optional(),
+    locale: z.unknown().optional(),
+    idempotency_key: z.unknown().optional(),
+    honeypot: z.unknown().optional(),
   })
   .transform((raw, ctx) => {
     const name = String(raw.name ?? "").trim();
@@ -95,9 +96,9 @@ export const leadSchema = z
       ctx.addIssue({ code: "custom", path: ["city"], message: "too_long" });
     }
 
-    const unitsNum =
-      typeof raw.units === "number" ? raw.units : Number.parseInt(String(raw.units).trim(), 10);
-    if (raw.units === "" || raw.units === null || raw.units === undefined || Number.isNaN(unitsNum)) {
+    const unitsRaw = String(raw.units ?? "").trim();
+    const unitsNum = typeof raw.units === "number" ? raw.units : Number(unitsRaw);
+    if (raw.units === null || raw.units === undefined || unitsRaw === "") {
       ctx.addIssue({ code: "custom", path: ["units"], message: "required" });
     } else if (!Number.isInteger(unitsNum) || unitsNum < 1 || unitsNum > 500) {
       ctx.addIssue({ code: "custom", path: ["units"], message: "invalid_units" });
@@ -106,7 +107,7 @@ export const leadSchema = z
     let monthlyRent: number | null = null;
     const rentRaw = raw.monthly_rent;
     if (rentRaw !== undefined && rentRaw !== null && String(rentRaw).trim() !== "") {
-      const n = typeof rentRaw === "number" ? rentRaw : Number.parseInt(String(rentRaw).trim(), 10);
+      const n = typeof rentRaw === "number" ? rentRaw : Number(String(rentRaw).trim());
       if (!Number.isInteger(n) || n < 0 || n > 100_000) {
         ctx.addIssue({ code: "custom", path: ["monthly_rent"], message: "invalid_rent" });
       } else {
@@ -160,12 +161,27 @@ export const leadSchema = z
 
 export type LeadPayload = z.output<typeof leadSchema>;
 
+const ERROR_CODES = new Set<string>([
+  "required",
+  "too_short",
+  "too_long",
+  "invalid",
+  "invalid_email",
+  "invalid_phone",
+  "invalid_postcode",
+  "invalid_units",
+  "invalid_rent",
+  "consent_required",
+  "invalid_locale",
+  "invalid_uuid",
+]);
+
 export function zodIssuesToFieldErrors(error: z.ZodError): FieldErrors {
   const out: FieldErrors = {};
   for (const issue of error.issues) {
     const key = issue.path[0];
     if (typeof key === "string" && !out[key as keyof FieldErrors]) {
-      out[key as keyof FieldErrors] = (issue.message as LeadErrorCode) || "invalid";
+      out[key as keyof FieldErrors] = ERROR_CODES.has(issue.message) ? (issue.message as LeadErrorCode) : "invalid";
     }
   }
   if (!Object.keys(out).length) out.form = "invalid";

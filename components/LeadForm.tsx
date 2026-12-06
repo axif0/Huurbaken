@@ -70,14 +70,7 @@ export function LeadForm({ locale, t }: Props) {
         }
       }
       setErrors(fe);
-      queueMicrotask(() => {
-        summaryRef.current?.focus();
-        const first = Object.keys(fe)[0];
-        if (first && first !== "form") {
-          const el = formRef.current?.querySelector<HTMLElement>(`[name="${first}"]`);
-          el?.focus();
-        }
-      });
+      queueMicrotask(() => summaryRef.current?.focus());
       return;
     }
 
@@ -151,6 +144,7 @@ export function LeadForm({ locale, t }: Props) {
       <div
         className="pointer-events-none absolute -left-[9999px] h-px w-px overflow-hidden opacity-0"
         aria-hidden="true"
+        inert
       >
         <label>
           Company website
@@ -346,18 +340,20 @@ export function LeadForm({ locale, t }: Props) {
         />
       </div>
 
-      <div className="flex items-start gap-3 text-[13px] leading-relaxed text-pewter">
-        <input
-          id={`${baseId}-consent`}
-          type="checkbox"
-          name="consent"
-          required
-          aria-required="true"
-          aria-invalid={!!errors.consent}
-          aria-describedby={errors.consent ? `${baseId}-consent-err` : undefined}
-          className="mt-1 h-5 w-5 min-h-5 min-w-5 accent-teal"
-        />
-        <label htmlFor={`${baseId}-consent`} className="min-h-11">
+      <div className="flex items-start gap-1 text-[13px] leading-relaxed text-pewter">
+        <label htmlFor={`${baseId}-consent`} className="-ml-3 inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center">
+          <input
+            id={`${baseId}-consent`}
+            type="checkbox"
+            name="consent"
+            required
+            aria-required="true"
+            aria-invalid={!!errors.consent}
+            aria-describedby={errors.consent ? `${baseId}-consent-err` : undefined}
+            className="h-5 w-5 cursor-pointer accent-teal"
+          />
+        </label>
+        <label htmlFor={`${baseId}-consent`} className="min-h-11 pt-3">
           {t.form.consentBefore}{" "}
           <Link href={localizedPath(locale, "privacy")} className="underline underline-offset-2 hover:text-ink">
             {t.form.privacyLink}
