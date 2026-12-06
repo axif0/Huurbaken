@@ -31,17 +31,22 @@ export async function POST(request: Request) {
     return json({ ok: false, error: "invalid_json", errors: { form: "invalid" } }, 400);
   }
 
+  // Honeypot first: fake success even if other fields are junk — no D1 write
+  if (
+    body &&
+    typeof body === "object" &&
+    "honeypot" in body &&
+    String((body as { honeypot?: unknown }).honeypot ?? "").trim() !== ""
+  ) {
+    return json({ ok: true, reference: fakeLeadReference() });
+  }
+
   const parsed = leadSchema.safeParse(body);
   if (!parsed.success) {
     return json({ ok: false, errors: zodIssuesToFieldErrors(parsed.error) }, 400);
   }
 
   const data = parsed.data;
-
-  // Honeypot: fake success, no D1 write
-  if (data.honeypot.trim() !== "") {
-    return json({ ok: true, reference: fakeLeadReference() });
-  }
 
   const id = crypto.randomUUID();
   const reference = generateLeadReference();
