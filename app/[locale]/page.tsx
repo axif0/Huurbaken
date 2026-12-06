@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { LeadForm } from "@/components/LeadForm";
+import { WhyTimeline } from "@/components/WhyTimeline";
 import { getDictionary, isLocale, localizedPath, type Locale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -57,30 +58,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </section>
 
         <section className="bg-canvas">
-          <div className="mx-auto max-w-[1400px] px-6 py-24 md:px-12 md:py-32">
-            <div className="max-w-3xl">
-              <h2 className="font-display text-[clamp(2rem,4.5vw,3.75rem)] leading-[1.12] text-ink">
+          <div className="mx-auto max-w-[1400px] px-6 py-16 md:px-12 md:py-24">
+            <div className="max-w-2xl">
+              <h2 className="font-display text-[clamp(2rem,4.2vw,3.25rem)] leading-[1.12] text-ink">
                 {t.why.title}
               </h2>
-              <p className="mt-6 max-w-[42ch] text-[15px] leading-relaxed text-pewter">{t.why.lead}</p>
+              <p className="mt-4 max-w-[46ch] text-[15px] leading-relaxed text-pewter">{t.why.lead}</p>
             </div>
-            <div className="mt-16 md:mt-20">
-              {t.why.items.map((item, i) => (
-                <div
-                  key={item.title}
-                  className="grid gap-3 border-t border-ink/10 py-10 md:grid-cols-[7rem_minmax(0,1fr)_minmax(0,1.2fr)] md:gap-10 md:py-12"
-                >
-                  <span className="text-[13px] font-medium tracking-[0.08em] text-teal">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="font-display text-[clamp(1.5rem,2.5vw,2.25rem)] leading-tight text-ink">
-                    {item.title}
-                  </h3>
-                  <p className="max-w-[40ch] text-[15px] leading-relaxed text-pewter">{item.body}</p>
-                </div>
-              ))}
-              <hr className="rule" />
-            </div>
+            <WhyTimeline items={t.why.items} />
           </div>
         </section>
 
