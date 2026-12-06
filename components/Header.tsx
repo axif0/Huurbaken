@@ -44,12 +44,12 @@ function HeaderInner({ locale, t, variant = "solid" }: Props) {
       }`}
     >
       <div className="mx-auto flex h-14 max-w-[1400px] items-center justify-between gap-4 px-6 md:h-16 md:px-12">
-        <Link href={localizedPath(locale)} className="relative z-10 block h-11 w-[132px]">
+        <Link href={localizedPath(locale)} className="relative z-10 block h-12 w-[168px] md:w-[184px]">
           <Image
             src="/brand/logo.svg"
             alt="Huurbaken"
             fill
-            sizes="132px"
+            sizes="184px"
             className={`object-contain object-left transition-hb ${overlay ? "brightness-0 invert" : ""}`}
           />
         </Link>

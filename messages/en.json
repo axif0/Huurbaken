@@ -145,10 +145,15 @@
     "contactBody": "Questions or deletion requests: contact@huurbaken.example."
   },
   "footer": {
-    "tagline": "German-backed property investor. We buy rented real estate in the Netherlands.",
+    "tagline": "German-backed property investor. We buy rented homes and buildings directly from owners in the Netherlands.",
+    "navTitle": "Pages",
+    "contactTitle": "Contact & office",
     "company": "Huurbaken GmbH",
     "address": "Friedrichstraße 123, 10117 Berlin, Germany",
-    "rights": "Fictional demo site — test data only."
+    "hours": "Mon–Fri, 09:00–18:00 CET",
+    "register": "HRB 000000 B (demo) · Berlin-Charlottenburg",
+    "socialLabel": "Follow Huurbaken (demo links)",
+    "rights": "© 2026 Huurbaken GmbH · Fictional demo site — test data only."
   },
   "notFound": {
     "title": "Page not found",

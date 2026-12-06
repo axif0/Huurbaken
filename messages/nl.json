@@ -145,10 +145,15 @@
     "contactBody": "Vragen of verwijderingsverzoeken: contact@huurbaken.example."
   },
   "footer": {
-    "tagline": "Vastgoedinvesteerder met Duits kapitaal. Wij kopen verhuurd vastgoed in Nederland.",
+    "tagline": "Vastgoedinvesteerder met Duits kapitaal. Wij kopen verhuurde woningen en panden rechtstreeks van eigenaren in Nederland.",
+    "navTitle": "Pagina's",
+    "contactTitle": "Contact & kantoor",
     "company": "Huurbaken GmbH",
     "address": "Friedrichstraße 123, 10117 Berlin, Duitsland",
-    "rights": "Fictieve demosite — alleen testgegevens."
+    "hours": "Ma–Vr, 09:00–18:00 CET",
+    "register": "HRB 000000 B (demo) · Berlin-Charlottenburg",
+    "socialLabel": "Volg Huurbaken (demolinks)",
+    "rights": "© 2026 Huurbaken GmbH · Fictieve demosite — alleen testgegevens."
   },
   "notFound": {
     "title": "Pagina niet gevonden",
