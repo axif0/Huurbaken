@@ -19,6 +19,53 @@
     "cta": "Leave your details",
     "ctaSecondary": "How it works"
   },
+  "stats": [
+    { "value": "24h", "label": "First personal response" },
+    { "value": "€0", "label": "Brokerage or listing fees" },
+    { "value": "Own equity", "label": "No financing contingency" },
+    { "value": "100%", "label": "Lease continuity for tenants" }
+  ],
+  "estimator": {
+    "eyebrow": "Indicative calculator",
+    "title": "Estimate your direct sale",
+    "lead": "Adjust your property details for an instant, non-binding indication — then send them straight to our acquisition team.",
+    "typeLabel": "Property type",
+    "types": {
+      "apartment": "Apartment",
+      "house": "Single-family",
+      "building": "Multi-family / Block"
+    },
+    "unitsLabel": "Rented units",
+    "rentLabel": "Total monthly rent",
+    "annualRent": "Annual gross rent",
+    "offerRange": "Indicative direct-offer range",
+    "feesSaved": "Est. agent fees saved (1.5%)",
+    "cta": "Use figures in inquiry form",
+    "applied": "Filled into the form below",
+    "disclaimer": "Indicative demo estimate (13×–16× gross annual rent). Final offers depend on location, lease terms, and condition."
+  },
+  "faq": {
+    "eyebrow": "Landlord FAQ",
+    "title": "Common questions from owners",
+    "items": [
+      {
+        "q": "Does my tenant have to leave when I sell?",
+        "a": "No. Under Dutch law ('koop breekt geen huur'), the existing lease transfers automatically to Huurbaken. Your tenant keeps their home and rights."
+      },
+      {
+        "q": "Do you buy without a financing contingency?",
+        "a": "Yes. Because Huurbaken invests with German equity, we can make offers without a bank financing clause ('geen financieringsvoorbehoud'), giving you certainty."
+      },
+      {
+        "q": "Can I sell as-is with deferred maintenance or a lower energy label?",
+        "a": "Yes. We buy rented homes and buildings in their current state — no renovations, staging, or public Funda listings required."
+      },
+      {
+        "q": "How quickly can we close at a Dutch notary?",
+        "a": "You choose the pace. Transfer at a Dutch notary can take place within weeks — including timing around a Box 3 reference date — or on a later date that suits you."
+      }
+    ]
+  },
   "why": {
     "title": "Why owners choose Huurbaken",
     "lead": "No public sale, no agent fees. Just a discreet conversation about a fair offer, grounded in Dutch tenant protection.",

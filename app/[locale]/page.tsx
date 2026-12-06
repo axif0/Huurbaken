@@ -2,8 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { FaqAccordion } from "@/components/FaqAccordion";
 import { Header } from "@/components/Header";
 import { LeadForm } from "@/components/LeadForm";
+import { PropertyEstimator } from "@/components/PropertyEstimator";
 import { WhyTimeline } from "@/components/WhyTimeline";
 import { getDictionary, isLocale, localizedPath, type Locale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
@@ -57,6 +59,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </div>
         </section>
 
+        <section className="border-y border-white/10 bg-ink text-white">
+          <div className="mx-auto grid max-w-[1400px] grid-cols-2 divide-x divide-y divide-white/10 md:grid-cols-4 md:divide-y-0">
+            {t.stats.map((stat) => (
+              <div key={stat.label} className="px-6 py-6 md:px-10 md:py-8">
+                <p className="font-display text-[clamp(1.45rem,2.4vw,2rem)] leading-none text-white">
+                  {stat.value}
+                </p>
+                <p className="mt-2 text-[13px] leading-snug text-white/65">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="bg-canvas">
           <div className="mx-auto max-w-[1400px] px-6 py-16 md:px-12 md:py-24">
             <div className="max-w-2xl">
@@ -69,7 +84,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </div>
         </section>
 
-        <section className="relative min-h-[72svh] overflow-hidden">
+        <PropertyEstimator locale={locale} t={t} />
+
+        <section className="relative min-h-[64svh] overflow-hidden">
           <Image
             src="/images/street.jpg"
             alt=""
@@ -78,7 +95,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             sizes="100vw"
           />
           <div className="panel-scrim absolute inset-0" />
-          <div className="relative z-10 mx-auto flex min-h-[72svh] w-full max-w-[1400px] flex-col items-start justify-end px-6 pb-16 pt-24 md:px-12 md:pb-24">
+          <div className="relative z-10 mx-auto flex min-h-[64svh] w-full max-w-[1400px] flex-col items-start justify-end px-6 pb-16 pt-24 md:px-12 md:pb-24">
             <h2 className="max-w-[16ch] font-display text-[clamp(2.4rem,6vw,4.5rem)] leading-[1.08] text-white">
               {t.teaser.title}
             </h2>
@@ -88,6 +105,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </Link>
           </div>
         </section>
+
+        <FaqAccordion eyebrow={t.faq.eyebrow} title={t.faq.title} items={t.faq.items} />
 
         <section id="inquiry" className="bg-sand">
           <div className="mx-auto grid max-w-[1400px] gap-12 px-6 py-24 md:grid-cols-[0.9fr_1.1fr] md:gap-16 md:px-12 md:py-32">

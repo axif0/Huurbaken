@@ -24,11 +24,28 @@ export function LeadForm({ locale, t }: Props) {
   const summaryRef = useRef<HTMLDivElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const unitsInputRef = useRef<HTMLInputElement>(null);
+  const rentInputRef = useRef<HTMLInputElement>(null);
   const baseId = useId();
 
   useEffect(() => {
     if (reference && successRef.current) successRef.current.focus();
   }, [reference]);
+
+  useEffect(() => {
+    function onPrefill(e: Event) {
+      const detail = (e as CustomEvent<{ units?: number; monthlyRent?: number }>).detail;
+      if (!detail) return;
+      if (unitsInputRef.current && typeof detail.units === "number") {
+        unitsInputRef.current.value = String(detail.units);
+      }
+      if (rentInputRef.current && typeof detail.monthlyRent === "number") {
+        rentInputRef.current.value = String(detail.monthlyRent);
+      }
+    }
+    window.addEventListener("huurbaken:prefill", onPrefill);
+    return () => window.removeEventListener("huurbaken:prefill", onPrefill);
+  }, []);
 
   function errMsg(field: keyof FieldErrors, code?: LeadErrorCode) {
     if (!code) return "";
@@ -286,6 +303,7 @@ export function LeadForm({ locale, t }: Props) {
             {t.form.units} <span aria-hidden="true">*</span>
           </label>
           <input
+            ref={unitsInputRef}
             id={`${baseId}-units`}
             name="units"
             type="number"
@@ -309,6 +327,7 @@ export function LeadForm({ locale, t }: Props) {
             {t.form.monthlyRent}
           </label>
           <input
+            ref={rentInputRef}
             id={`${baseId}-rent`}
             name="monthly_rent"
             type="number"

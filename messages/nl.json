@@ -19,6 +19,53 @@
     "cta": "Laat uw gegevens achter",
     "ctaSecondary": "Hoe het werkt"
   },
+  "stats": [
+    { "value": "24 uur", "label": "Eerste persoonlijke reactie" },
+    { "value": "€0", "label": "Makelaars- of advertentiekosten" },
+    { "value": "Eigen vermogen", "label": "Geen financieringsvoorbehoud" },
+    { "value": "100%", "label": "Bestaand huurcontract blijft lopen" }
+  ],
+  "estimator": {
+    "eyebrow": "Indicatieve calculator",
+    "title": "Bereken uw directe verkoop",
+    "lead": "Stel uw pandgegevens in voor een directe, vrijblijvende indicatie — en neem de cijfers met één klik mee naar het aanvraagformulier.",
+    "typeLabel": "Type pand",
+    "types": {
+      "apartment": "Appartement",
+      "house": "Woning",
+      "building": "Meergezinspand / Blok"
+    },
+    "unitsLabel": "Verhuurde eenheden",
+    "rentLabel": "Totale maandhuur",
+    "annualRent": "Bruto jaarhuur",
+    "offerRange": "Indicatief direct bod",
+    "feesSaved": "Bespaarde courtage (ca. 1,5%)",
+    "cta": "Vul gegevens in formulier in",
+    "applied": "Overgenomen in het formulier hieronder",
+    "disclaimer": "Indicatieve demoberekening (13×–16× bruto jaarhuur). Het definitieve bod hangt af van locatie, huurcontract en staat van het pand."
+  },
+  "faq": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Duidelijkheid voor verhuurders",
+    "items": [
+      {
+        "q": "Moet mijn huurder vertrekken als ik verkoop?",
+        "a": "Nee. In Nederland geldt 'koop breekt geen huur'. Het lopende huurcontract gaat ongewijzigd over op Huurbaken; de huurder blijft gewoon wonen."
+      },
+      {
+        "q": "Kopen jullie zonder financieringsvoorbehoud?",
+        "a": "Ja. Omdat Huurbaken investeert met Duits eigen vermogen, kunnen wij bieden zonder financieringsvoorbehoud. Zo heeft u direct zekerheid."
+      },
+      {
+        "q": "Kan ik het pand verkopen met achterstallig onderhoud of lager energielabel?",
+        "a": "Ja. Wij kopen verhuurde woningen en panden in de huidige staat ('as-is') — zonder verbouwing, styling of openbare Funda-plaatsing."
+      },
+      {
+        "q": "Hoe snel kan de overdracht bij de notaris plaatsvinden?",
+        "a": "U bepaalt het tempo. Overdracht bij een Nederlandse notaris kan binnen enkele weken — bijvoorbeeld rond een Box 3-peildatum — of op een later gewenst moment."
+      }
+    ]
+  },
   "why": {
     "title": "Waarom eigenaren voor Huurbaken kiezen",
     "lead": "Geen openbare verkoop, geen makelaarskosten. Gewoon een discreet gesprek over een eerlijk bod, met de Nederlandse huurbescherming als uitgangspunt.",
