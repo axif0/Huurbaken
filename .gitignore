@@ -3,6 +3,7 @@ node_modules/
 .cloudflare/
 .vinext/
 .wrangler/
+# Local Miniflare/Vite D1 state (also under .cloudflare/state)
 dist/
 .env
 .env.*

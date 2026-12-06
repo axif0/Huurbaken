@@ -71,7 +71,9 @@ npx wrangler d1 migrations apply huurbaken-leads --local
 npm run dev
 ```
 
-Query local leads:
+`vite` persists local D1 under `.cloudflare/state/` while `wrangler d1 … --local` uses `.wrangler/state/`. After migrations, if inserts fail with `no such table: leads`, apply the SQL files once to the Vite DB (same hash filename under `.cloudflare/state/v3/d1/…/*.sqlite`) or copy the migrated sqlite from `.wrangler/state/`.
+
+Query local leads (Wrangler store):
 
 ```bash
 npx wrangler d1 execute huurbaken-leads --local --command "SELECT reference, email, created_at FROM leads ORDER BY created_at DESC LIMIT 5"
