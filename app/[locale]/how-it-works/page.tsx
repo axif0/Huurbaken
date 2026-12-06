@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
+import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { getDictionary, isLocale, localizedPath, type Locale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -25,27 +26,32 @@ export default async function HowItWorksPage({ params }: { params: Promise<{ loc
   return (
     <>
       <Header locale={locale} t={t} />
-      <main id="main" className="mx-auto max-w-[1400px] px-6 pb-24 pt-28 md:px-12 md:pb-32 md:pt-32">
-        <h1 className="max-w-[14ch] font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.08]">{t.how.title}</h1>
-        <p className="mt-6 max-w-[42ch] text-[15px] leading-relaxed text-pewter">{t.how.lead}</p>
-        <ol className="mt-16 md:mt-20">
-          {t.how.steps.map((step, i) => (
-            <li
-              key={step.title}
-              className="grid gap-3 border-t border-ink/10 py-10 md:grid-cols-[7rem_minmax(0,1fr)_minmax(0,1.3fr)] md:gap-10 md:py-14"
-            >
-              <span className="text-[13px] font-medium tracking-[0.08em] text-teal">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h2 className="font-display text-[clamp(1.6rem,3vw,2.5rem)] leading-tight">{step.title}</h2>
-              <p className="max-w-[40ch] text-[15px] leading-relaxed text-pewter">{step.body}</p>
-            </li>
-          ))}
-          <hr className="rule" />
-        </ol>
-        <Link href={localizedPath(locale, "sell")} className="btn-primary mt-14 transition-hb">
-          {t.hero.cta}
-        </Link>
+      <main id="main" className="bg-ash/40">
+        <div className="mx-auto max-w-[1040px] px-6 pb-24 pt-28 md:px-12 md:pb-32 md:pt-36">
+          <p className="animate-rise text-[13px] font-medium uppercase tracking-[0.08em] text-copper-safe">
+            Huurbaken
+          </p>
+          <h1 className="animate-rise-d1 mt-3 max-w-[14ch] font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.08] text-ink">
+            {t.how.title}
+          </h1>
+          <p className="animate-rise-d2 mt-6 max-w-[46ch] text-[15px] leading-relaxed text-pewter">
+            {t.how.lead}
+          </p>
+
+          <ProcessTimeline steps={t.how.steps} />
+
+          <div className="mt-16 flex flex-col items-start justify-between gap-6 rounded-[6px] bg-sand px-6 py-9 md:mt-20 md:flex-row md:items-center md:px-10 md:py-11">
+            <div>
+              <h2 className="font-display text-[clamp(1.6rem,3vw,2.25rem)] leading-tight text-ink">
+                {t.finalCta.title}
+              </h2>
+              <p className="mt-2 max-w-[42ch] text-[15px] text-graphite">{t.finalCta.body}</p>
+            </div>
+            <Link href={localizedPath(locale, "sell")} className="btn-primary shrink-0 transition-hb">
+              {t.hero.cta}
+            </Link>
+          </div>
+        </div>
       </main>
     </>
   );

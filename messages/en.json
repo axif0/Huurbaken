@@ -42,10 +42,10 @@
     "title": "How it works",
     "lead": "A short, clear process designed for rented real estate in the Netherlands.",
     "steps": [
-      { "title": "Inquiry", "body": "Share basic details about the property and how we can reach you." },
-      { "title": "Call & review", "body": "We review location, lease, and condition of the asset." },
-      { "title": "Offer", "body": "You receive a non-binding offer with clear terms." },
-      { "title": "Notary & transfer", "body": "If you accept, we handle closing. The tenant stays — sale does not break the lease." }
+      { "duration": "2 min", "title": "Inquiry", "body": "Share basic details about the property and how we can reach you." },
+      { "duration": "Within 24h", "title": "Call & review", "body": "We review location, lease, and condition of the asset." },
+      { "duration": "Within 5 days", "title": "Offer", "body": "You receive a non-binding offer with clear terms." },
+      { "duration": "Your timeline", "title": "Notary & transfer", "body": "If you accept, we handle closing. The tenant stays — sale does not break the lease." }
     ]
   },
   "about": {

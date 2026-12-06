@@ -42,10 +42,10 @@
     "title": "Hoe het werkt",
     "lead": "Een kort, duidelijk traject — afgestemd op verhuurd vastgoed in Nederland.",
     "steps": [
-      { "title": "Aanvraag", "body": "U deelt basisgegevens over het pand en hoe wij u bereiken." },
-      { "title": "Gesprek & analyse", "body": "Wij bekijken locatie, huurcontract en staat van het object." },
-      { "title": "Bod", "body": "U ontvangt een vrijblijvend bod met heldere voorwaarden." },
-      { "title": "Notaris & overdracht", "body": "Bij akkoord regelen wij de juridische afronding. De huurder blijft — koop breekt geen huur." }
+      { "duration": "2 min", "title": "Aanvraag", "body": "U deelt basisgegevens over het pand en hoe wij u bereiken." },
+      { "duration": "Binnen 24 uur", "title": "Gesprek & analyse", "body": "Wij bekijken locatie, huurcontract en staat van het object." },
+      { "duration": "Binnen 5 dagen", "title": "Bod", "body": "U ontvangt een vrijblijvend bod met heldere voorwaarden." },
+      { "duration": "Op uw tempo", "title": "Notaris & overdracht", "body": "Bij akkoord regelen wij de juridische afronding. De huurder blijft — koop breekt geen huur." }
     ]
   },
   "about": {
